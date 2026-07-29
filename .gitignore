@@ -1,3 +1,4 @@
 *.txt
 .mypy_cache
 .gitignore
+deneme.py
